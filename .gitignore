@@ -1,0 +1,28 @@
+# Environment / secrets
+.env
+*.env
+.env.local
+
+# Raw data pulls — large, regenerable, don't belong in git history
+data/
+*.json
+!package.json
+
+# Backtest outputs (regenerate via script — keep repo light)
+# Comment this out if you want to track results over time instead
+eurusd_trade_log.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Excel temp files
+~$*.xlsx
